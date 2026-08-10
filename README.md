@@ -1,3 +1,5 @@
+
+
 # DSP(digital signal processing)
 
 ## intro
@@ -12,7 +14,7 @@
 
 ### lab1
 
-要求详见`lab/assignment-requirements.md`。
+要求详见`labs/lab1/assignment-requirements.md`。
 
 实验报告（`lab/数字信号处理实验报告.pdf`）摘要：
 
